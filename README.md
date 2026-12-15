@@ -34,7 +34,7 @@ class Siddhant:
 ### 🔮 [Aether AI](https://github.com/TENSEI3011/Aether-AI-Platform)
 Ask a spreadsheet questions in plain English, by typing or speaking. An LLM writes the pandas code, an AST allowlist and a sandbox keep it safe, and the answer comes back as a chart, a table and written insights.
 
-✅ 491 tests in CI · 🔁 Groq → Gemini failover · 🎙️ voice input
+✅ 492 tests in CI · 🔁 Groq → Gemini failover · 🎙️ voice input
 
 <a href="https://aether-frontend-f0tf.onrender.com"><img src="https://img.shields.io/badge/Live_demo-6c63ff?style=flat-square&logo=render&logoColor=white" alt="Live demo"/></a>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
