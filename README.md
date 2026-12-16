@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://aether-frontend-f0tf.onrender.com"><img src="https://img.shields.io/badge/Aether_AI-Try_the_live_demo-6c63ff?style=for-the-badge&logo=render&logoColor=white" alt="Try the Aether AI live demo"/></a>
+  <a href="https://tensei3011.github.io"><img src="https://img.shields.io/badge/Portfolio-tensei3011.github.io-00c6ff?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio site: tensei3011.github.io"/></a>
   <img src="https://img.shields.io/badge/UPES-Dehradun,_India-00c6ff?style=for-the-badge" alt="UPES, Dehradun, India"/>
   <img src="https://komarev.com/ghpvc/?username=TENSEI3011&color=6c63ff&style=for-the-badge&label=Profile+views" alt="Profile views"/>
 </p>
