@@ -30,5 +30,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          committer: TENSEI3011 <144117247+TENSEI3011@users.noreply.github.com>
+          author: TENSEI3011 <144117247+TENSEI3011@users.noreply.github.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
